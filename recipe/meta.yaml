@@ -103,6 +103,8 @@ source:
 
 build:
   number: {{ build_number }}
+  force_use_keys:
+    - openssl
 
 requirements:
   build:

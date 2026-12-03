@@ -103,6 +103,7 @@ source:
 
 build:
   number: {{ build_number }}
+  skip: true  # [openssl != 4]
   force_use_keys:
     - openssl
 

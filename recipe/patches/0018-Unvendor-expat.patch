@@ -1,7 +1,7 @@
-From 9c2d721da3d7e2c9beac2baf3d1bdd555cd8717e Mon Sep 17 00:00:00 2001
+From f92f4f9f986d26c5753fe311c4be527d4c742cda Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Wed, 29 Mar 2023 23:07:10 -0500
-Subject: [PATCH 18/25] Unvendor expat
+Subject: [PATCH 18/30] Unvendor expat
 
 ---
  PCbuild/_elementtree.vcxproj         | 29 ++----------
@@ -11,7 +11,7 @@ Subject: [PATCH 18/25] Unvendor expat
  4 files changed, 8 insertions(+), 138 deletions(-)
 
 diff --git a/PCbuild/_elementtree.vcxproj b/PCbuild/_elementtree.vcxproj
-index c33e8e3c23..f47bcd8e4e 100644
+index c33e8e3c232..f47bcd8e4e6 100644
 --- a/PCbuild/_elementtree.vcxproj
 +++ b/PCbuild/_elementtree.vcxproj
 @@ -93,40 +93,19 @@
@@ -60,7 +60,7 @@ index c33e8e3c23..f47bcd8e4e 100644
    <ItemGroup>
      <ResourceCompile Include="..\PC\python_nt.rc" />
 diff --git a/PCbuild/_elementtree.vcxproj.filters b/PCbuild/_elementtree.vcxproj.filters
-index 2ce694e1b5..88a13faa68 100644
+index 2ce694e1b53..88a13faa683 100644
 --- a/PCbuild/_elementtree.vcxproj.filters
 +++ b/PCbuild/_elementtree.vcxproj.filters
 @@ -17,78 +17,10 @@
@@ -143,7 +143,7 @@ index 2ce694e1b5..88a13faa68 100644
    <ItemGroup>
      <ResourceCompile Include="..\PC\python_nt.rc">
 diff --git a/PCbuild/pyexpat.vcxproj b/PCbuild/pyexpat.vcxproj
-index d9b6beafb4..5fe782f11a 100644
+index d9b6beafb4e..5fe782f11a8 100644
 --- a/PCbuild/pyexpat.vcxproj
 +++ b/PCbuild/pyexpat.vcxproj
 @@ -90,28 +90,19 @@
@@ -180,7 +180,7 @@ index d9b6beafb4..5fe782f11a 100644
    <ItemGroup>
      <ResourceCompile Include="..\PC\python_nt.rc" />
 diff --git a/PCbuild/pyexpat.vcxproj.filters b/PCbuild/pyexpat.vcxproj.filters
-index baa06e4491..b8280b4049 100644
+index baa06e4491f..b8280b4049c 100644
 --- a/PCbuild/pyexpat.vcxproj.filters
 +++ b/PCbuild/pyexpat.vcxproj.filters
 @@ -11,42 +11,10 @@

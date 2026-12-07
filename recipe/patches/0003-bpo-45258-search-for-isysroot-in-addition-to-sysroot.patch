@@ -1,7 +1,7 @@
-From 2685a9233ab23d15fb64145255ce3925dedb8d94 Mon Sep 17 00:00:00 2001
+From 38dccdb103e6d2315d774482a33fd6ec28710c77 Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Tue, 21 Sep 2021 13:05:20 -0500
-Subject: [PATCH 03/26] bpo-45258: search for -isysroot in addition to
+Subject: [PATCH 03/32] bpo-45258: search for -isysroot in addition to
  --sysroot
 
 -isysroot is for macOS, while --sysroot is for gcc/linux
@@ -10,7 +10,7 @@ Subject: [PATCH 03/26] bpo-45258: search for -isysroot in addition to
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/setup.py b/setup.py
-index ad8fb81b21..f7005862c2 100644
+index ad8fb81b218..f7005862c2d 100644
 --- a/setup.py
 +++ b/setup.py
 @@ -166,7 +166,7 @@ def sysroot_paths(make_vars, subdirs):

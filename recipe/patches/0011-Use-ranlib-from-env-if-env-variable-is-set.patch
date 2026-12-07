@@ -1,14 +1,14 @@
-From 403b8647daef94e36dc79951924651f37f74d7e8 Mon Sep 17 00:00:00 2001
+From f75a57201a6b89633e372f654027b1508045578c Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Sun, 3 Nov 2019 15:09:45 -0600
-Subject: [PATCH 11/26] Use ranlib from env if env variable is set
+Subject: [PATCH 11/32] Use ranlib from env if env variable is set
 
 ---
  Lib/distutils/sysconfig.py | 3 +++
  1 file changed, 3 insertions(+)
 
 diff --git a/Lib/distutils/sysconfig.py b/Lib/distutils/sysconfig.py
-index 03b8558419..00133ded58 100644
+index 03b85584190..00133ded588 100644
 --- a/Lib/distutils/sysconfig.py
 +++ b/Lib/distutils/sysconfig.py
 @@ -258,6 +258,9 @@ def customize_compiler(compiler):

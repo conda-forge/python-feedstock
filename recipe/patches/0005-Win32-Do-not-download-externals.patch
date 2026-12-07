@@ -1,14 +1,14 @@
-From 08ac8c6c7f955c0d7a8d0ddbb9089f6f4f302660 Mon Sep 17 00:00:00 2001
+From 640def4f41d618f775d07bf3d98d97ef0e0704e8 Mon Sep 17 00:00:00 2001
 From: Ray Donnelly <mingw.android@gmail.com>
 Date: Thu, 7 Sep 2017 11:35:47 +0100
-Subject: [PATCH 05/26] Win32: Do not download externals
+Subject: [PATCH 05/32] Win32: Do not download externals
 
 ---
  PCbuild/build.bat | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/PCbuild/build.bat b/PCbuild/build.bat
-index d333ceabd2..11e3d16a4f 100644
+index d333ceabd2e..11e3d16a4fd 100644
 --- a/PCbuild/build.bat
 +++ b/PCbuild/build.bat
 @@ -97,7 +97,7 @@ if "%IncludeCTypes%"=="" set IncludeCTypes=true

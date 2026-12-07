@@ -1,7 +1,7 @@
 From 9bf524cf3f6e1747887a32b530fb19ab8e5f72b5 Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Fri, 20 Aug 2021 10:23:51 -0700
-Subject: [PATCH 14/28] Unvendor tcltk
+Subject: [PATCH 14/29] Unvendor tcltk
 
 ---
  PCbuild/_tkinter.vcxproj |  6 ------

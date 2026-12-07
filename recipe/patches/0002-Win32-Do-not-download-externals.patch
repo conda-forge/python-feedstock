@@ -1,7 +1,7 @@
 From a8fea8e8af7cf1ef206f414493bbe8528d1afb9a Mon Sep 17 00:00:00 2001
 From: Ray Donnelly <mingw.android@gmail.com>
 Date: Thu, 7 Sep 2017 11:35:47 +0100
-Subject: [PATCH 02/28] Win32: Do not download externals
+Subject: [PATCH 02/29] Win32: Do not download externals
 
 ---
  PCbuild/build.bat | 2 +-

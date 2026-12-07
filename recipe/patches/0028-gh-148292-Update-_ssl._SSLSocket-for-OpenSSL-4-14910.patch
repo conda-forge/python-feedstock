@@ -1,7 +1,7 @@
-From 28e8c6a4bc1d196477ee80b6ce83f80ea3c5e1fb Mon Sep 17 00:00:00 2001
+From b3d33504b747faeae94ea7dbc56d480b38ffd044 Mon Sep 17 00:00:00 2001
 From: Victor Stinner <vstinner@python.org>
 Date: Mon, 4 May 2026 13:52:57 +0200
-Subject: [PATCH 27/28] gh-148292: Update _ssl._SSLSocket for OpenSSL 4
+Subject: [PATCH 28/29] gh-148292: Update _ssl._SSLSocket for OpenSSL 4
  (#149102)
 
 The _SSLSocket object now remembers if it gets an EOF error. In this
@@ -57,7 +57,7 @@ index ac66aa0353a..ed0504366cd 100644
  
      # this one's based on asyncore.dispatcher
 diff --git a/Modules/_ssl.c b/Modules/_ssl.c
-index 53095b83447..cd99af5528d 100644
+index 6a2e5df4b3c..2e6aba1d465 100644
 --- a/Modules/_ssl.c
 +++ b/Modules/_ssl.c
 @@ -338,6 +338,16 @@ typedef struct {
@@ -127,7 +127,7 @@ index 53095b83447..cd99af5528d 100644
      timeout = GET_SOCKET_TIMEOUT(sock);
      has_timeout = (timeout > 0);
      if (has_timeout) {
-@@ -2382,6 +2414,11 @@ _ssl__SSLSocket_write_impl(PySSLSocket *self, Py_buffer *b)
+@@ -2384,6 +2416,11 @@ _ssl__SSLSocket_write_impl(PySSLSocket *self, Py_buffer *b)
          BIO_set_nbio(SSL_get_wbio(self->ssl), nonblocking);
      }
  
@@ -139,7 +139,7 @@ index 53095b83447..cd99af5528d 100644
      timeout = GET_SOCKET_TIMEOUT(sock);
      has_timeout = (timeout > 0);
      if (has_timeout) {
-@@ -2518,6 +2555,11 @@ _ssl__SSLSocket_read_impl(PySSLSocket *self, Py_ssize_t len,
+@@ -2520,6 +2557,11 @@ _ssl__SSLSocket_read_impl(PySSLSocket *self, Py_ssize_t len,
          Py_INCREF(sock);
      }
  

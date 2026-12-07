@@ -1,7 +1,7 @@
 From 6eb66aea5ddc86a00b441f4447380794cfdf101e Mon Sep 17 00:00:00 2001
 From: Ray Donnelly <mingw.android@gmail.com>
 Date: Fri, 2 Oct 2020 00:03:12 +0200
-Subject: [PATCH 09/28] cross compile darwin
+Subject: [PATCH 09/29] cross compile darwin
 
 By Isuru Fernando.
 ---

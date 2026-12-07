@@ -1,7 +1,7 @@
 From 2b6dd192bf78167e795e737e628427c11901d67a Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Wed, 29 Sep 2021 15:21:55 -0700
-Subject: [PATCH 16/28] unvendor zlib
+Subject: [PATCH 16/29] unvendor zlib
 
 ---
  PCbuild/pythoncore.vcxproj         | 33 ++-------------

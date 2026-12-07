@@ -1,7 +1,7 @@
-From 1a145ea1533e00859858c8e87b1c3967b1427453 Mon Sep 17 00:00:00 2001
+From 2f324e89cc41f209691f71e54886c7313a7c6155 Mon Sep 17 00:00:00 2001
 From: Victor Stinner <vstinner@python.org>
 Date: Wed, 25 Mar 2026 07:44:47 +0100
-Subject: [PATCH 25/28] gh-146207: Add support for OpenSSL 4.0.0 alpha1
+Subject: [PATCH 26/29] gh-146207: Add support for OpenSSL 4.0.0 alpha1
  (GH-146217)
 MIME-Version: 1.0
 Content-Type: text/plain; charset=UTF-8
@@ -146,7 +146,7 @@ index 54bf0797c64..4dd9db5a6dc 100644
              try_protocol_combo(ssl.PROTOCOL_TLSv1_1, ssl.PROTOCOL_TLSv1_2, False)
  
 diff --git a/Modules/_ssl.c b/Modules/_ssl.c
-index 57f3cb8dc76..953cd3d9bff 100644
+index 21ada5c986c..f010a76ef48 100644
 --- a/Modules/_ssl.c
 +++ b/Modules/_ssl.c
 @@ -127,6 +127,17 @@ static void _PySSLFixErrno(void) {
@@ -197,7 +197,7 @@ index 57f3cb8dc76..953cd3d9bff 100644
      int index_counter;
      int rdn_level = -1;
      int retcode;
-@@ -5973,12 +5984,18 @@ sslmodule_init_constants(PyObject *m)
+@@ -5975,12 +5986,18 @@ sslmodule_init_constants(PyObject *m)
                              PY_SSL_VERSION_TLS_CLIENT);
      PyModule_AddIntConstant(m, "PROTOCOL_TLS_SERVER",
                              PY_SSL_VERSION_TLS_SERVER);

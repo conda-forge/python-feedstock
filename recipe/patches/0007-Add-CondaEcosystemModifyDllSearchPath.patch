@@ -1,7 +1,7 @@
 From 8b62af2e4e45e806d0fa856b1b3363c7e44e4747 Mon Sep 17 00:00:00 2001
 From: Ray Donnelly <mingw.android@gmail.com>
 Date: Tue, 24 Dec 2019 18:37:17 +0100
-Subject: [PATCH 07/28] Add CondaEcosystemModifyDllSearchPath()
+Subject: [PATCH 07/29] Add CondaEcosystemModifyDllSearchPath()
 
   The python interpreter is modifed so that it works as if the python interpreter
   was called with the following conda directories.

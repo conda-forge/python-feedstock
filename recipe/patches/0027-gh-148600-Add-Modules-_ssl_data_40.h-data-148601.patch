@@ -1,7 +1,7 @@
-From a31d757a50ce63b462f0805b2358cef480309504 Mon Sep 17 00:00:00 2001
+From 64a495b14ad8bfad2d06ed3352e3bbdabfccc05e Mon Sep 17 00:00:00 2001
 From: Victor Stinner <vstinner@python.org>
 Date: Wed, 15 Apr 2026 15:59:02 +0200
-Subject: [PATCH 26/28] gh-148600: Add Modules/_ssl_data_40.h data (#148601)
+Subject: [PATCH 27/29] gh-148600: Add Modules/_ssl_data_40.h data (#148601)
 
 The Modules/_ssl_data_40.h file was created with the commands:
 
@@ -36,7 +36,7 @@ index 4dd9db5a6dc..ac66aa0353a 100644
              self.assertEqual(catch.unraisable.exc_type, ZeroDivisionError)
  
 diff --git a/Modules/_ssl.c b/Modules/_ssl.c
-index 953cd3d9bff..53095b83447 100644
+index f010a76ef48..6a2e5df4b3c 100644
 --- a/Modules/_ssl.c
 +++ b/Modules/_ssl.c
 @@ -117,8 +117,13 @@ static void _PySSLFixErrno(void) {

@@ -1,7 +1,7 @@
 From 3ed77e39622e87615cfb54a4cee631a6e200eaca Mon Sep 17 00:00:00 2001
 From: Marcel Bargull <marcel.bargull@udo.edu>
 Date: Thu, 14 Dec 2023 22:16:33 +0100
-Subject: [PATCH 22/28] Allow linking ncursesw/panelw on macOS if available
+Subject: [PATCH 22/29] Allow linking ncursesw/panelw on macOS if available
 
 Signed-off-by: Marcel Bargull <marcel.bargull@udo.edu>
 ---

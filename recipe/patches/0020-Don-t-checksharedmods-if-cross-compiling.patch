@@ -1,7 +1,7 @@
 From d6cb7885193440163355ab8f66ea8a8baa526833 Mon Sep 17 00:00:00 2001
 From: "Uwe L. Korn" <uwe.korn@quantco.com>
 Date: Fri, 1 Sep 2023 23:32:14 +0200
-Subject: [PATCH 20/28] Don't checksharedmods if cross-compiling
+Subject: [PATCH 20/29] Don't checksharedmods if cross-compiling
 
 ---
  Makefile.pre.in |  2 +-

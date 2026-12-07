@@ -1,8 +1,8 @@
-From 5cea8fc0cbe0ba93c269f8c027f0765f8f71d4ea Mon Sep 17 00:00:00 2001
+From f74eedc25c6435df9327562db760219e89fa4274 Mon Sep 17 00:00:00 2001
 From: "Miss Islington (bot)"
  <31488909+miss-islington@users.noreply.github.com>
 Date: Fri, 13 Feb 2026 21:28:14 +0100
-Subject: [PATCH 24/28] gh-144787: [tests] Allow TLS v1.2 to be minimum version
+Subject: [PATCH 25/29] gh-144787: [tests] Allow TLS v1.2 to be minimum version
  (GH-144790)
 
 Allow TLS v1.2 to be minimum version

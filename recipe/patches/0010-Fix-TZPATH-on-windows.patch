@@ -1,14 +1,14 @@
-From 16392697522a3c98cde6275094ad2bfebef9a69d Mon Sep 17 00:00:00 2001
+From ddb0b9f8da0b9b52e5f5ad21dfa852b8bbf1bdf8 Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Wed, 7 Oct 2020 10:08:30 -0500
-Subject: [PATCH 10/23] Fix TZPATH on windows
+Subject: [PATCH 10/28] Fix TZPATH on windows
 
 ---
  Lib/sysconfig.py | 1 +
  1 file changed, 1 insertion(+)
 
 diff --git a/Lib/sysconfig.py b/Lib/sysconfig.py
-index acc8d4d..8406979 100644
+index acc8d4d1826..8406979f96d 100644
 --- a/Lib/sysconfig.py
 +++ b/Lib/sysconfig.py
 @@ -673,6 +673,7 @@ def _init_config_vars():

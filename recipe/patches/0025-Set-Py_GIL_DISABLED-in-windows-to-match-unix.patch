@@ -1,7 +1,7 @@
 From 0ad29f9e584a082c2f666eee971cff956b0e3e9a Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Tue, 2 Dec 2025 09:46:56 -0800
-Subject: [PATCH 25/25] Set Py_GIL_DISABLED in windows to match unix
+Subject: [PATCH 25/30] Set Py_GIL_DISABLED in windows to match unix
 
 This is not set upstream because the windows distribution supports
 free-threaded and default builds at the same time. We have the

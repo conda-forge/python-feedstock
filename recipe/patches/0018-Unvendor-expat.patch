@@ -1,7 +1,7 @@
 From 173f2f5eae9c4278c9fe3e3d2d1fe456777da1c9 Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Wed, 29 Mar 2023 23:07:10 -0500
-Subject: [PATCH 18/25] Unvendor expat
+Subject: [PATCH 18/30] Unvendor expat
 
 ---
  PCbuild/_elementtree.vcxproj         | 30 ++----------

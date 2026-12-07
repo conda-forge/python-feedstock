@@ -1,7 +1,7 @@
 From 15f8d6df4f41fb397cf8f163da1bf6785631ff8a Mon Sep 17 00:00:00 2001
 From: Ray Donnelly <mingw.android@gmail.com>
 Date: Tue, 5 Dec 2017 22:47:59 +0000
-Subject: [PATCH 03/25] Fix find_library so that it looks in sys.prefix/lib
+Subject: [PATCH 03/30] Fix find_library so that it looks in sys.prefix/lib
  first
 
 ---

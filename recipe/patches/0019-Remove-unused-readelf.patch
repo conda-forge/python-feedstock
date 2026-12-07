@@ -1,7 +1,7 @@
 From dd9f63df21e99375cb4f01b61fb0d5d4726f2b44 Mon Sep 17 00:00:00 2001
 From: Charles Bousseau <cbousseau@anaconda.com>
 Date: Thu, 25 May 2023 17:56:53 -0400
-Subject: [PATCH 19/25] Remove unused readelf
+Subject: [PATCH 19/30] Remove unused readelf
 
 readelf has been dropped.
 .. date: 2022-11-02-10-56-40

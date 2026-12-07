@@ -98,6 +98,8 @@ source:
 
 build:
   number: {{ build_number }}
+  force_use_keys:
+    - openssl
   python_site_packages_path: {{ site_packages_path }}
   script_env:
     - PY_INTERP_DEBUG={{ py_interp_debug }}

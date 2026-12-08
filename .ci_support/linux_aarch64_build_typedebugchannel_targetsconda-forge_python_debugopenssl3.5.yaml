@@ -1,5 +1,5 @@
 DOCKER_PLATFORM:
-- linux/amd64
+- linux/aarch64
 build_type:
 - debug
 bzip2:
@@ -21,7 +21,7 @@ cxx_compiler:
 cxx_compiler_version:
 - '15'
 docker_image:
-- quay.io/condaforge/linux-anvil-x86_64:alma10
+- quay.io/condaforge/linux-anvil-aarch64:alma10
 expat:
 - '2'
 libffi:
@@ -32,6 +32,8 @@ libuuid:
 - '2'
 ncurses:
 - '6'
+nss:
+- '3'
 openssl:
 - '3.5'
 pin_run_as_build:
@@ -45,7 +47,9 @@ readline:
 sqlite:
 - '3'
 target_platform:
-- linux-ppc64le
+- linux-aarch64
+tk:
+- '8.6'
 zip_keys:
 - - build_type
   - channel_targets

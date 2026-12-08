@@ -1,7 +1,7 @@
-From 001294fada5001e7e948524d61442fc38feb3b99 Mon Sep 17 00:00:00 2001
+From ad92df86df710722bdbf9c2d14170082fde73f33 Mon Sep 17 00:00:00 2001
 From: Ray Donnelly <mingw.android@gmail.com>
 Date: Wed, 16 Aug 2017 11:45:28 +0100
-Subject: [PATCH 24/26] Do not pass -g to GCC when not Py_DEBUG
+Subject: [PATCH 24/32] Do not pass -g to GCC when not Py_DEBUG
 
 This bloats our exe and our modules a lot.
 ---
@@ -10,7 +10,7 @@ This bloats our exe and our modules a lot.
  2 files changed, 4 insertions(+), 4 deletions(-)
 
 diff --git a/configure b/configure
-index 3f16540617..3e5f961421 100755
+index 3f165406175..3e5f9614217 100755
 --- a/configure
 +++ b/configure
 @@ -4806,9 +4806,9 @@ if test "$ac_test_CFLAGS" = set; then
@@ -35,7 +35,7 @@ index 3f16540617..3e5f961421 100755
  	    ;;
  	*)
 diff --git a/configure.ac b/configure.ac
-index 1accf16a01..b661bd272d 100644
+index 1accf16a01d..b661bd272dc 100644
 --- a/configure.ac
 +++ b/configure.ac
 @@ -2089,7 +2089,7 @@ then

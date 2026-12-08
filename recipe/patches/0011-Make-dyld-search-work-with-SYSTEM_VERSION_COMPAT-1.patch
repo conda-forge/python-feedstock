@@ -1,7 +1,7 @@
-From d52ae57e1726f27db5a64a4c4b3e44db41352070 Mon Sep 17 00:00:00 2001
+From 30b081956c12ee7ad43873fa5c0cd2199b13d415 Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Mon, 25 Jan 2021 03:28:08 -0600
-Subject: [PATCH 11/28] Make dyld search work with SYSTEM_VERSION_COMPAT=1
+Subject: [PATCH 11/27] Make dyld search work with SYSTEM_VERSION_COMPAT=1
 
 In macOS Big Sur, if the executable was compiled with `MACOSX_DEPLOYMENT_TARGET=10.15`
 or below, then SYSTEM_VERSION_COMPAT=1 is the default which means that Big Sur
@@ -18,7 +18,7 @@ and this code using 10.16
  1 file changed, 4 insertions(+), 2 deletions(-)
 
 diff --git a/Modules/_ctypes/callproc.c b/Modules/_ctypes/callproc.c
-index 380a8f9..4eaee29 100644
+index 380a8f93c88..4eaee2987ac 100644
 --- a/Modules/_ctypes/callproc.c
 +++ b/Modules/_ctypes/callproc.c
 @@ -1508,7 +1508,7 @@ copy_com_pointer(PyObject *self, PyObject *args)

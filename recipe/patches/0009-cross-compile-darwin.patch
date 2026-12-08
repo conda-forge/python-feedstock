@@ -1,7 +1,7 @@
-From e907c26cabb5b057db06fc0790af24bf9cc72530 Mon Sep 17 00:00:00 2001
+From 7cc2c94defee382b5e59f3e35532a9bb9a2cc160 Mon Sep 17 00:00:00 2001
 From: Ray Donnelly <mingw.android@gmail.com>
 Date: Fri, 2 Oct 2020 00:03:12 +0200
-Subject: [PATCH 09/28] cross compile darwin
+Subject: [PATCH 09/27] cross compile darwin
 
 By Isuru Fernando.
 ---
@@ -11,7 +11,7 @@ By Isuru Fernando.
  3 files changed, 18 insertions(+), 1 deletion(-)
 
 diff --git a/Lib/platform.py b/Lib/platform.py
-index 36489d4..3727884 100644
+index 36489d4fdd9..37278847c0a 100644
 --- a/Lib/platform.py
 +++ b/Lib/platform.py
 @@ -474,7 +474,12 @@ def win32_ver(release='', version='', csd='', ptype=''):
@@ -29,10 +29,10 @@ index 36489d4..3727884 100644
      try:
          import plistlib
 diff --git a/configure b/configure
-index 6f7ff1b..1c7a694 100755
+index 0462e573507..58aec9ffd7c 100755
 --- a/configure
 +++ b/configure
-@@ -4157,6 +4157,9 @@ then
+@@ -4180,6 +4180,9 @@ then
  	*-*-linux*)
  		ac_sys_system=Linux
  		;;
@@ -42,7 +42,7 @@ index 6f7ff1b..1c7a694 100755
  	*-*-cygwin*)
  		ac_sys_system=Cygwin
  		;;
-@@ -4640,6 +4643,9 @@ if test "$cross_compiling" = yes; then
+@@ -4663,6 +4666,9 @@ if test "$cross_compiling" = yes; then
  		esac
  		;;
  	*-gnu)
@@ -53,10 +53,10 @@ index 6f7ff1b..1c7a694 100755
  		;;
  	*-*-cygwin*)
 diff --git a/configure.ac b/configure.ac
-index 9923805..022ff40 100644
+index 5a6240e721b..31246a4456c 100644
 --- a/configure.ac
 +++ b/configure.ac
-@@ -339,6 +339,9 @@ then
+@@ -355,6 +355,9 @@ then
  	*-*-linux*)
  		ac_sys_system=Linux
  		;;
@@ -66,7 +66,7 @@ index 9923805..022ff40 100644
  	*-*-cygwin*)
  		ac_sys_system=Cygwin
  		;;
-@@ -792,6 +795,9 @@ if test "$cross_compiling" = yes; then
+@@ -808,6 +811,9 @@ if test "$cross_compiling" = yes; then
  	*-gnu)
  		_host_ident=$host_cpu
  		;;

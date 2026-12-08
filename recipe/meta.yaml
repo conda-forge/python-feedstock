@@ -87,19 +87,18 @@ source:
       - patches/0017-Do-not-pass-g-to-GCC-when-not-Py_DEBUG.patch
       - patches/0018-Unvendor-expat.patch
       - patches/0019-Remove-unused-readelf.patch
-      - patches/0020-Don-t-checksharedmods-if-cross-compiling.patch
-      - patches/0021-Override-configure-LIBFFI.patch
-      - patches/0022-Unvendor-libmpdec.patch
+      - patches/0020-Override-configure-LIBFFI.patch
+      - patches/0021-Unvendor-libmpdec.patch
 {% if 'conda-forge' in channel_targets %}
-      - patches/0023-Brand-conda-forge.patch
+      - patches/0022-Brand-conda-forge.patch
 {% endif %}
-      - patches/0024-Do-not-define-pid_t-as-it-might-conflict-with-the-ac.patch
-      - patches/0025-Unvendor-zstd.patch
+      - patches/0023-Do-not-define-pid_t-as-it-might-conflict-with-the-ac.patch
+      - patches/0024-Unvendor-zstd.patch
 {% if freethreading == "yes" %}
-      - patches/0026-Set-Py_GIL_DISABLED-in-windows-to-match-unix.patch
+      - patches/0025-Set-Py_GIL_DISABLED-in-windows-to-match-unix.patch
 {% endif %}
-      - patches/0027-More-unixy-layout-for-windows.patch
-      - patches/0028-Avoid-erroring-when-conda-site.pth-has-non-existent-.patch
+      - patches/0026-More-unixy-layout-for-windows.patch
+      - patches/0027-Avoid-erroring-when-conda-site.pth-has-non-existent-.patch
 
 build:
   number: {{ build_number }}

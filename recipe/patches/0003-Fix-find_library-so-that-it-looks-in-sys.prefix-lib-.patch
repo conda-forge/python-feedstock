@@ -1,7 +1,7 @@
-From c6b9a31264b57e60dc9b7a8ff7f82f9a14dd7640 Mon Sep 17 00:00:00 2001
+From 15f8d6df4f41fb397cf8f163da1bf6785631ff8a Mon Sep 17 00:00:00 2001
 From: Ray Donnelly <mingw.android@gmail.com>
 Date: Tue, 5 Dec 2017 22:47:59 +0000
-Subject: [PATCH 03/26] Fix find_library so that it looks in sys.prefix/lib
+Subject: [PATCH 03/25] Fix find_library so that it looks in sys.prefix/lib
  first
 
 ---
@@ -25,7 +25,7 @@ index 583c47daff3..ab9b01c87e2 100644
          yield os.path.join(executable_path, name[len('@executable_path/'):])
  
 diff --git a/Lib/ctypes/util.py b/Lib/ctypes/util.py
-index cd67fd87efc..9acb6e8c25f 100644
+index 83a1aa40f83..e94fd10e05b 100644
 --- a/Lib/ctypes/util.py
 +++ b/Lib/ctypes/util.py
 @@ -135,7 +135,8 @@ def dllist():

@@ -1,20 +1,20 @@
-From f3e6d6c8135552bd4de25849f43396121c7d0698 Mon Sep 17 00:00:00 2001
+From 173f2f5eae9c4278c9fe3e3d2d1fe456777da1c9 Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Wed, 29 Mar 2023 23:07:10 -0500
-Subject: [PATCH 18/26] Unvendor expat
+Subject: [PATCH 18/25] Unvendor expat
 
 ---
- PCbuild/_elementtree.vcxproj         | 29 ++----------
- PCbuild/_elementtree.vcxproj.filters | 68 ----------------------------
- PCbuild/pyexpat.vcxproj              | 17 ++-----
- PCbuild/pyexpat.vcxproj.filters      | 32 -------------
- 4 files changed, 8 insertions(+), 138 deletions(-)
+ PCbuild/_elementtree.vcxproj         | 30 ++----------
+ PCbuild/_elementtree.vcxproj.filters | 71 ----------------------------
+ PCbuild/pyexpat.vcxproj              | 18 ++-----
+ PCbuild/pyexpat.vcxproj.filters      | 35 --------------
+ 4 files changed, 8 insertions(+), 146 deletions(-)
 
 diff --git a/PCbuild/_elementtree.vcxproj b/PCbuild/_elementtree.vcxproj
-index c33e8e3c232..f47bcd8e4e6 100644
+index 261126ba28a..f47bcd8e4e6 100644
 --- a/PCbuild/_elementtree.vcxproj
 +++ b/PCbuild/_elementtree.vcxproj
-@@ -93,40 +93,19 @@
+@@ -93,41 +93,19 @@
    </PropertyGroup>
    <ItemDefinitionGroup>
      <ClCompile>
@@ -33,6 +33,7 @@ index c33e8e3c232..f47bcd8e4e6 100644
 -  <ItemGroup>
 -    <ClInclude Include="..\Modules\expat\ascii.h" />
 -    <ClInclude Include="..\Modules\expat\asciitab.h" />
+-    <ClInclude Include="..\Modules\expat\entities.h" />
 -    <ClInclude Include="..\Modules\expat\expat.h" />
 -    <ClInclude Include="..\Modules\expat\expat_config.h" />
 -    <ClInclude Include="..\Modules\expat\expat_external.h" />
@@ -60,10 +61,10 @@ index c33e8e3c232..f47bcd8e4e6 100644
    <ItemGroup>
      <ResourceCompile Include="..\PC\python_nt.rc" />
 diff --git a/PCbuild/_elementtree.vcxproj.filters b/PCbuild/_elementtree.vcxproj.filters
-index 2ce694e1b53..88a13faa683 100644
+index ead096bbd03..88a13faa683 100644
 --- a/PCbuild/_elementtree.vcxproj.filters
 +++ b/PCbuild/_elementtree.vcxproj.filters
-@@ -17,78 +17,10 @@
+@@ -17,81 +17,10 @@
        <UniqueIdentifier>{f99990ba-cd06-40cc-8f28-d2d424ec13be}</UniqueIdentifier>
      </Filter>
    </ItemGroup>
@@ -72,6 +73,9 @@ index 2ce694e1b53..88a13faa683 100644
 -      <Filter>Header Files\expat</Filter>
 -    </ClInclude>
 -    <ClInclude Include="..\Modules\expat\asciitab.h">
+-      <Filter>Header Files\expat</Filter>
+-    </ClInclude>
+-    <ClInclude Include="..\Modules\expat\entities.h">
 -      <Filter>Header Files\expat</Filter>
 -    </ClInclude>
 -    <ClInclude Include="..\Modules\expat\expat.h">
@@ -143,10 +147,10 @@ index 2ce694e1b53..88a13faa683 100644
    <ItemGroup>
      <ResourceCompile Include="..\PC\python_nt.rc">
 diff --git a/PCbuild/pyexpat.vcxproj b/PCbuild/pyexpat.vcxproj
-index d9b6beafb4e..ec5d4b64b3c 100644
+index b8b31e4d863..ec5d4b64b3c 100644
 --- a/PCbuild/pyexpat.vcxproj
 +++ b/PCbuild/pyexpat.vcxproj
-@@ -90,28 +90,19 @@
+@@ -90,29 +90,19 @@
    <PropertyGroup Label="UserMacros" />
    <ItemDefinitionGroup>
      <ClCompile>
@@ -163,6 +167,7 @@ index d9b6beafb4e..ec5d4b64b3c 100644
 +    </Link>
    </ItemDefinitionGroup>
 -  <ItemGroup>
+-    <ClInclude Include="..\Modules\expat\entities.h" />
 -    <ClInclude Include="..\Modules\expat\fallthrough.h" />
 -    <ClInclude Include="..\Modules\expat\hash_table.h" />
 -    <ClInclude Include="..\Modules\expat\memory_sanitizer.h" />
@@ -180,14 +185,17 @@ index d9b6beafb4e..ec5d4b64b3c 100644
    <ItemGroup>
      <ResourceCompile Include="..\PC\python_nt.rc" />
 diff --git a/PCbuild/pyexpat.vcxproj.filters b/PCbuild/pyexpat.vcxproj.filters
-index baa06e4491f..b8280b4049c 100644
+index 096e4ad3889..b8280b4049c 100644
 --- a/PCbuild/pyexpat.vcxproj.filters
 +++ b/PCbuild/pyexpat.vcxproj.filters
-@@ -11,42 +11,10 @@
+@@ -11,45 +11,10 @@
        <UniqueIdentifier>{f1dbbdb5-41e5-4a88-bf8e-13da010c0ce4}</UniqueIdentifier>
      </Filter>
    </ItemGroup>
 -  <ItemGroup>
+-    <ClInclude Include="..\Modules\expat\entities.h">
+-      <Filter>Header Files</Filter>
+-    </ClInclude>
 -    <ClInclude Include="..\Modules\expat\fallthrough.h">
 -      <Filter>Header Files</Filter>
 -    </ClInclude>

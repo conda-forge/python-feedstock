@@ -1,7 +1,7 @@
-From 35ea6e0ea76e9afd8fd327df4b7070b8c4556cd6 Mon Sep 17 00:00:00 2001
+From 28ee8fad0bcf8964484de44aa19fcfd0a96403e7 Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Sat, 25 Sep 2021 10:07:05 -0700
-Subject: [PATCH 15/26] unvendor xz
+Subject: [PATCH 15/25] unvendor xz
 
 ---
  PCbuild/_lzma.vcxproj | 10 +++-------

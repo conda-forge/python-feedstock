@@ -1,7 +1,7 @@
-From 7bc5eca5b7aa57753d86c754b840d2e8ea5af118 Mon Sep 17 00:00:00 2001
+From 99b518d2abff4df4da540b3e464828455274967e Mon Sep 17 00:00:00 2001
 From: "Uwe L. Korn" <uwelk@xhochy.com>
 Date: Tue, 22 Jul 2025 18:07:54 +0200
-Subject: [PATCH 25/28] Unvendor zstd
+Subject: [PATCH 24/27] Unvendor zstd
 
 ---
  PCbuild/_zstd.vcxproj         |  58 +------------
@@ -9,7 +9,7 @@ Subject: [PATCH 25/28] Unvendor zstd
  2 files changed, 6 insertions(+), 209 deletions(-)
 
 diff --git a/PCbuild/_zstd.vcxproj b/PCbuild/_zstd.vcxproj
-index 5f5122b..f4ac5be 100644
+index 683a44535ca..fa113b0cd87 100644
 --- a/PCbuild/_zstd.vcxproj
 +++ b/PCbuild/_zstd.vcxproj
 @@ -95,76 +95,26 @@
@@ -94,7 +94,7 @@ index 5f5122b..f4ac5be 100644
    <ItemGroup>
      <ResourceCompile Include="..\PC\python_nt.rc" />
 diff --git a/PCbuild/_zstd.vcxproj.filters b/PCbuild/_zstd.vcxproj.filters
-index 8d7bde3..8c4b868 100644
+index eec666e5eaf..5028bb5592d 100644
 --- a/PCbuild/_zstd.vcxproj.filters
 +++ b/PCbuild/_zstd.vcxproj.filters
 @@ -30,96 +30,6 @@
@@ -199,8 +199,9 @@ index 8d7bde3..8c4b868 100644
        <Filter>Header Files</Filter>
      </ClInclude>
 -    <ClInclude Include="$(zstdDir)lib\zstd.h">
--      <Filter>Header Files\zstd</Filter>
--    </ClInclude>
++    <ClInclude Include="$(condaDir)\include\zstd.h">
+       <Filter>Header Files\zstd</Filter>
+     </ClInclude>
 -    <ClInclude Include="$(zstdDir)lib\zstd_errors.h">
 -      <Filter>Header Files\zstd</Filter>
 -    </ClInclude>
@@ -262,9 +263,8 @@ index 8d7bde3..8c4b868 100644
 -      <Filter>Header Files\zstd</Filter>
 -    </ClInclude>
 -    <ClInclude Include="$(zstdDir)lib\compress\zstdmt_compress.h">
-+    <ClInclude Include="$(condaDir)\include\zstd.h">
-       <Filter>Header Files\zstd</Filter>
-     </ClInclude>
+-      <Filter>Header Files\zstd</Filter>
+-    </ClInclude>
 -    <ClInclude Include="$(zstdDir)lib\decompress\zstd_ddict.h">
 +    <ClInclude Include="$(condaDir)\include\zstd_errors.h">
        <Filter>Header Files\zstd</Filter>

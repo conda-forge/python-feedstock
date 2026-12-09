@@ -32,8 +32,10 @@ libuuid:
 - '2'
 ncurses:
 - '6'
+nss:
+- '3'
 openssl:
-- '3.5'
+- '4'
 pin_run_as_build:
   python:
     min_pin: x.x
@@ -45,7 +47,9 @@ readline:
 sqlite:
 - '3'
 target_platform:
-- linux-ppc64le
+- linux-64
+tk:
+- '8.6'
 zip_keys:
 - - build_type
   - channel_targets

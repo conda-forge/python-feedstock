@@ -1,7 +1,7 @@
-From 671f806af5ce845cd658fcd3e5642db0241a84c9 Mon Sep 17 00:00:00 2001
+From ca08b86de73fcf42f322016333126627f67e949b Mon Sep 17 00:00:00 2001
 From: Charles Bousseau <cbousseau@anaconda.com>
 Date: Thu, 25 May 2023 17:56:53 -0400
-Subject: [PATCH 19/23] Remove unused readelf
+Subject: [PATCH 19/29] Remove unused readelf
 
 readelf has been dropped.
 .. date: 2022-11-02-10-56-40
@@ -15,7 +15,7 @@ Drop unused build dependency on ``readelf``.
  1 file changed, 1 deletion(-)
 
 diff --git a/Makefile.pre.in b/Makefile.pre.in
-index 3e9b5cb..c046ca7 100644
+index 3e9b5cbb7a4..c046ca78b1b 100644
 --- a/Makefile.pre.in
 +++ b/Makefile.pre.in
 @@ -38,7 +38,6 @@ CC=		@CC@

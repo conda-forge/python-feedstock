@@ -72,9 +72,23 @@ source:
       - patches/0021-Override-configure-LIBFFI.patch
       - patches/0022-Allow-linking-ncursesw-panelw-on-macOS-if-available.patch
       - patches/0023-Do-not-define-pid_t-as-it-might-conflict-with-the-ac.patch
+{% if openssl == "4" %}
+      # prerequisites
+      # backport https://github.com/python/cpython/pull/141802
+      - patches/0024-gh-141801-Use-accessors-for-ASN1_STRING-fields-in-li.patch
+      # backport https://github.com/python/cpython/pull/144790
+      - patches/0025-gh-144787-tests-Allow-TLS-v1.2-to-be-minimum-version.patch
+      # backport https://github.com/python/cpython/pull/149783 (unmerged; 5 commits)
+      - patches/0026-gh-146207-Add-support-for-OpenSSL-4.0.0-alpha1-GH-14.patch
+      - patches/0027-gh-148600-Add-Modules-_ssl_data_40.h-data-148601.patch
+      - patches/0028-gh-148292-Update-_ssl._SSLSocket-for-OpenSSL-4-14910.patch
+      - patches/0029-gh-148600-Add-OpenSSL-4.0.0-support-to-test-configur.patch
+{% endif %}
 
 build:
   number: {{ build_number }}
+  force_use_keys:
+    - openssl
   script_env:
     - PY_INTERP_DEBUG={{ py_interp_debug }}
 

@@ -1,7 +1,7 @@
 From f9c40b774ecd7e52d932964d9dc872e6fd010bd9 Mon Sep 17 00:00:00 2001
 From: "Uwe L. Korn" <uwe.korn@quantco.com>
 Date: Tue, 5 Sep 2023 21:51:31 +0200
-Subject: [PATCH 20/25] Override configure LIBFFI
+Subject: [PATCH 20/30] Override configure LIBFFI
 
 ---
  configure | 2 +-

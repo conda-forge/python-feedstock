@@ -1,7 +1,7 @@
 From fed0b2ef4f090cc1d0fe0f03393d36ba4344e688 Mon Sep 17 00:00:00 2001
 From: "Uwe L. Korn" <uwelk@xhochy.com>
 Date: Tue, 22 Jul 2025 18:07:54 +0200
-Subject: [PATCH 24/25] Unvendor zstd
+Subject: [PATCH 24/30] Unvendor zstd
 
 ---
  PCbuild/_zstd.vcxproj         |  58 +------------

@@ -8,8 +8,8 @@ jobs:
     vmImage: $(vm_image)
   strategy:
     matrix:
-      osx_64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingno:
-        CONFIG: osx_64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingno
+      osx_64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingnoopenssl3.5:
+        CONFIG: osx_64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingnoopenssl3.5
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -18,8 +18,8 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15
-      osx_64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingyes:
-        CONFIG: osx_64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingyes
+      osx_64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingnoopenssl4:
+        CONFIG: osx_64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingnoopenssl4
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -28,8 +28,8 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15
-      osx_64_build_typereleasechannel_targetsconda-forge_mainfreethreadingno:
-        CONFIG: osx_64_build_typereleasechannel_targetsconda-forge_mainfreethreadingno
+      osx_64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingyesopenssl3.5:
+        CONFIG: osx_64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingyesopenssl3.5
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -38,8 +38,8 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15
-      osx_64_build_typereleasechannel_targetsconda-forge_mainfreethreadingyes:
-        CONFIG: osx_64_build_typereleasechannel_targetsconda-forge_mainfreethreadingyes
+      osx_64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingyesopenssl4:
+        CONFIG: osx_64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingyesopenssl4
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -48,8 +48,48 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15
-      osx_arm64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingno:
-        CONFIG: osx_arm64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingno
+      osx_64_build_typereleasechannel_targetsconda-forge_mainfreethreadingnoopenssl3.5:
+        CONFIG: osx_64_build_typereleasechannel_targetsconda-forge_mainfreethreadingnoopenssl3.5
+        UPLOAD_PACKAGES: 'True'
+        build_workspace_dir: ~/miniforge3/conda-bld
+        free_disk_space: skip
+        pagefile_size: 0
+        resize_partitions: false
+        store_build_artifacts: false
+        tools_install_dir: ~/miniforge3
+        vm_image: macOS-15
+      osx_64_build_typereleasechannel_targetsconda-forge_mainfreethreadingnoopenssl4:
+        CONFIG: osx_64_build_typereleasechannel_targetsconda-forge_mainfreethreadingnoopenssl4
+        UPLOAD_PACKAGES: 'True'
+        build_workspace_dir: ~/miniforge3/conda-bld
+        free_disk_space: skip
+        pagefile_size: 0
+        resize_partitions: false
+        store_build_artifacts: false
+        tools_install_dir: ~/miniforge3
+        vm_image: macOS-15
+      osx_64_build_typereleasechannel_targetsconda-forge_mainfreethreadingyesopenssl3.5:
+        CONFIG: osx_64_build_typereleasechannel_targetsconda-forge_mainfreethreadingyesopenssl3.5
+        UPLOAD_PACKAGES: 'True'
+        build_workspace_dir: ~/miniforge3/conda-bld
+        free_disk_space: skip
+        pagefile_size: 0
+        resize_partitions: false
+        store_build_artifacts: false
+        tools_install_dir: ~/miniforge3
+        vm_image: macOS-15
+      osx_64_build_typereleasechannel_targetsconda-forge_mainfreethreadingyesopenssl4:
+        CONFIG: osx_64_build_typereleasechannel_targetsconda-forge_mainfreethreadingyesopenssl4
+        UPLOAD_PACKAGES: 'True'
+        build_workspace_dir: ~/miniforge3/conda-bld
+        free_disk_space: skip
+        pagefile_size: 0
+        resize_partitions: false
+        store_build_artifacts: false
+        tools_install_dir: ~/miniforge3
+        vm_image: macOS-15
+      osx_arm64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingnoopenssl3.5:
+        CONFIG: osx_arm64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingnoopenssl3.5
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -58,8 +98,8 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15-arm64
-      osx_arm64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingyes:
-        CONFIG: osx_arm64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingyes
+      osx_arm64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingnoopenssl4:
+        CONFIG: osx_arm64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingnoopenssl4
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -68,8 +108,8 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15-arm64
-      osx_arm64_build_typereleasechannel_targetsconda-forge_mainfreethreadingno:
-        CONFIG: osx_arm64_build_typereleasechannel_targetsconda-forge_mainfreethreadingno
+      osx_arm64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingyesopenssl3.5:
+        CONFIG: osx_arm64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingyesopenssl3.5
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip
@@ -78,8 +118,48 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15-arm64
-      osx_arm64_build_typereleasechannel_targetsconda-forge_mainfreethreadingyes:
-        CONFIG: osx_arm64_build_typereleasechannel_targetsconda-forge_mainfreethreadingyes
+      osx_arm64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingyesopenssl4:
+        CONFIG: osx_arm64_build_typedebugchannel_targetsconda-forge_python_debugfreethreadingyesopenssl4
+        UPLOAD_PACKAGES: 'True'
+        build_workspace_dir: ~/miniforge3/conda-bld
+        free_disk_space: skip
+        pagefile_size: 0
+        resize_partitions: false
+        store_build_artifacts: false
+        tools_install_dir: ~/miniforge3
+        vm_image: macOS-15-arm64
+      osx_arm64_build_typereleasechannel_targetsconda-forge_mainfreethreadingnoopenssl3.5:
+        CONFIG: osx_arm64_build_typereleasechannel_targetsconda-forge_mainfreethreadingnoopenssl3.5
+        UPLOAD_PACKAGES: 'True'
+        build_workspace_dir: ~/miniforge3/conda-bld
+        free_disk_space: skip
+        pagefile_size: 0
+        resize_partitions: false
+        store_build_artifacts: false
+        tools_install_dir: ~/miniforge3
+        vm_image: macOS-15-arm64
+      osx_arm64_build_typereleasechannel_targetsconda-forge_mainfreethreadingnoopenssl4:
+        CONFIG: osx_arm64_build_typereleasechannel_targetsconda-forge_mainfreethreadingnoopenssl4
+        UPLOAD_PACKAGES: 'True'
+        build_workspace_dir: ~/miniforge3/conda-bld
+        free_disk_space: skip
+        pagefile_size: 0
+        resize_partitions: false
+        store_build_artifacts: false
+        tools_install_dir: ~/miniforge3
+        vm_image: macOS-15-arm64
+      osx_arm64_build_typereleasechannel_targetsconda-forge_mainfreethreadingyesopenssl3.5:
+        CONFIG: osx_arm64_build_typereleasechannel_targetsconda-forge_mainfreethreadingyesopenssl3.5
+        UPLOAD_PACKAGES: 'True'
+        build_workspace_dir: ~/miniforge3/conda-bld
+        free_disk_space: skip
+        pagefile_size: 0
+        resize_partitions: false
+        store_build_artifacts: false
+        tools_install_dir: ~/miniforge3
+        vm_image: macOS-15-arm64
+      osx_arm64_build_typereleasechannel_targetsconda-forge_mainfreethreadingyesopenssl4:
+        CONFIG: osx_arm64_build_typereleasechannel_targetsconda-forge_mainfreethreadingyesopenssl4
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: skip

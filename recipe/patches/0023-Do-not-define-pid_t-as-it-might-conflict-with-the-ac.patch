@@ -1,7 +1,7 @@
 From 1295e0705be75dcbfe4c8006e3556f41fc7f2dcb Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Sun, 12 Jan 2025 10:37:29 +0530
-Subject: [PATCH 23/25] Do not define pid_t as it might conflict with the
+Subject: [PATCH 23/30] Do not define pid_t as it might conflict with the
  actual definition
 
 ---

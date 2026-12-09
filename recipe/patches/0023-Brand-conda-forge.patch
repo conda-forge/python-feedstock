@@ -1,7 +1,7 @@
-From 123d2e238326c135dd3f664fdf80b455a181cd8e Mon Sep 17 00:00:00 2001
+From 93f1a076a429fdccf1e33dfe8af89918a2930107 Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Wed, 28 Aug 2024 11:12:22 -0500
-Subject: [PATCH 23/25] Brand conda-forge
+Subject: [PATCH 23/30] Brand conda-forge
 
 ---
  Lib/platform.py     | 1 +
@@ -9,7 +9,7 @@ Subject: [PATCH 23/25] Brand conda-forge
  2 files changed, 3 insertions(+), 2 deletions(-)
 
 diff --git a/Lib/platform.py b/Lib/platform.py
-index fd93841d03..17d59c7702 100755
+index fd93841d034..17d59c77025 100755
 --- a/Lib/platform.py
 +++ b/Lib/platform.py
 @@ -1198,6 +1198,7 @@ def _sys_version(sys_version=None):
@@ -21,7 +21,7 @@ index fd93841d03..17d59c7702 100755
              r'(?:,\s*([\w ]*)'  # ", builddate"
              r'(?:,\s*([\w :]*))?)?\)\s*'  # ", buildtime)<space>"
 diff --git a/Python/getversion.c b/Python/getversion.c
-index 226b2f999a..92e4459bda 100644
+index 226b2f999a6..92e4459bdac 100644
 --- a/Python/getversion.c
 +++ b/Python/getversion.c
 @@ -15,9 +15,9 @@ void _Py_InitVersion(void)

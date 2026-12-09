@@ -1,7 +1,7 @@
-From f5376852f88f72fef85c847858f20a9e135573d0 Mon Sep 17 00:00:00 2001
+From 73c4e4b66b3130dc51ca66dfdf1a5019bf1a8e6d Mon Sep 17 00:00:00 2001
 From: Ray Donnelly <mingw.android@gmail.com>
 Date: Sat, 27 Oct 2018 18:48:30 +0100
-Subject: [PATCH 04/25] Disable registry lookup unless CONDA_PY_ALLOW_REG_PATHS
+Subject: [PATCH 04/30] Disable registry lookup unless CONDA_PY_ALLOW_REG_PATHS
  is not 0
 
 Co-authored-by: Isuru Fernando<isuruf@gmail.com>
@@ -11,7 +11,7 @@ Co-authored-by: Isuru Fernando<isuruf@gmail.com>
  2 files changed, 3 insertions(+), 1 deletion(-)
 
 diff --git a/Modules/getpath.c b/Modules/getpath.c
-index d0128b20fa..e7cfeba25e 100644
+index d0128b20fae..e7cfeba25ec 100644
 --- a/Modules/getpath.c
 +++ b/Modules/getpath.c
 @@ -945,6 +945,7 @@ _PyConfig_InitPathConfig(PyConfig *config, int compute_path_config)
@@ -23,7 +23,7 @@ index d0128b20fa..e7cfeba25e 100644
          !progname_to_dict(dict, "real_executable") ||
          !library_to_dict(dict, "library") ||
 diff --git a/Modules/getpath.py b/Modules/getpath.py
-index 8a4bf6d735..37cfee3d2e 100644
+index 8a4bf6d735e..37cfee3d2e7 100644
 --- a/Modules/getpath.py
 +++ b/Modules/getpath.py
 @@ -52,6 +52,7 @@

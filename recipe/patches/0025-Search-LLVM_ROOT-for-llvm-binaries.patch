@@ -1,14 +1,14 @@
-From 918ab6350562e69b52c902c2baad6ba604bdb044 Mon Sep 17 00:00:00 2001
+From e9fe354e60b48186c262033b5b28a860e67cff11 Mon Sep 17 00:00:00 2001
 From: "Uwe L. Korn" <uwe.korn@quantco.com>
 Date: Wed, 3 Sep 2025 13:32:24 +0200
-Subject: [PATCH 25/25] Search LLVM_ROOT for llvm binaries
+Subject: [PATCH 25/30] Search LLVM_ROOT for llvm binaries
 
 ---
  Tools/jit/_llvm.py | 5 +++++
  1 file changed, 5 insertions(+)
 
 diff --git a/Tools/jit/_llvm.py b/Tools/jit/_llvm.py
-index b68da1b6be..88070133dd 100644
+index b68da1b6be1..88070133ddb 100644
 --- a/Tools/jit/_llvm.py
 +++ b/Tools/jit/_llvm.py
 @@ -68,6 +68,11 @@ async def _get_brew_llvm_prefix(*, echo: bool = False) -> str | None:

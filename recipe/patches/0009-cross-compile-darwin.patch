@@ -1,7 +1,7 @@
-From 15246153401be728be3a7d14848279a14d9a39b0 Mon Sep 17 00:00:00 2001
+From 6fe3aadc08de9bd539cea5b9966c9045a15d7d65 Mon Sep 17 00:00:00 2001
 From: Ray Donnelly <mingw.android@gmail.com>
 Date: Fri, 2 Oct 2020 00:03:12 +0200
-Subject: [PATCH 09/25] cross compile darwin
+Subject: [PATCH 09/30] cross compile darwin
 
 By Isuru Fernando.
 ---
@@ -11,7 +11,7 @@ By Isuru Fernando.
  3 files changed, 18 insertions(+), 1 deletion(-)
 
 diff --git a/Lib/platform.py b/Lib/platform.py
-index 8895177e32..fd93841d03 100755
+index 8895177e326..fd93841d034 100755
 --- a/Lib/platform.py
 +++ b/Lib/platform.py
 @@ -460,7 +460,12 @@ def win32_ver(release='', version='', csd='', ptype=''):
@@ -29,7 +29,7 @@ index 8895177e32..fd93841d03 100755
      try:
          import plistlib
 diff --git a/configure b/configure
-index 73d317a659..d89ccd3fbe 100755
+index 73d317a659b..d89ccd3fbe9 100755
 --- a/configure
 +++ b/configure
 @@ -4052,6 +4052,9 @@ then
@@ -53,7 +53,7 @@ index 73d317a659..d89ccd3fbe 100755
  		_host_ident=
  		;;
 diff --git a/configure.ac b/configure.ac
-index 4ef6de9dd6..7296f38965 100644
+index 4ef6de9dd6e..7296f38965b 100644
 --- a/configure.ac
 +++ b/configure.ac
 @@ -324,6 +324,9 @@ then

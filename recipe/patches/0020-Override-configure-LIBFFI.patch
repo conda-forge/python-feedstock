@@ -1,17 +1,17 @@
-From c9ebb07b34a3804ba2bf874dc3127cb92c19cae9 Mon Sep 17 00:00:00 2001
+From f9c40b774ecd7e52d932964d9dc872e6fd010bd9 Mon Sep 17 00:00:00 2001
 From: "Uwe L. Korn" <uwe.korn@quantco.com>
 Date: Tue, 5 Sep 2023 21:51:31 +0200
-Subject: [PATCH 21/26] Override configure LIBFFI
+Subject: [PATCH 20/25] Override configure LIBFFI
 
 ---
  configure | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/configure b/configure
-index 2cd1442f7cf..20ebfa2ce56 100755
+index c0d2c3be15c..dec258ba1bd 100755
 --- a/configure
 +++ b/configure
-@@ -15453,7 +15453,7 @@ if test "x$ac_cv_lib_ffi_ffi_call" = xyes
+@@ -15475,7 +15475,7 @@ if test "x$ac_cv_lib_ffi_ffi_call" = xyes
  then :
  
                  have_libffi=yes

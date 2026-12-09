@@ -1,7 +1,7 @@
-From 0a00924f59de3cc09f5c7f6117b089c2d3f555de Mon Sep 17 00:00:00 2001
+From 1295e0705be75dcbfe4c8006e3556f41fc7f2dcb Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Sun, 12 Jan 2025 10:37:29 +0530
-Subject: [PATCH 24/26] Do not define pid_t as it might conflict with the
+Subject: [PATCH 23/25] Do not define pid_t as it might conflict with the
  actual definition
 
 ---
@@ -60,7 +60,7 @@ index 01d76216586..bb5cc1d3aba 100644
  module _testlimitedcapi
  [clinic start generated code]*/
 diff --git a/Modules/clinic/posixmodule.c.h b/Modules/clinic/posixmodule.c.h
-index 15d1650d004..3591760d332 100644
+index c7d2edded67..c20d802b7c9 100644
 --- a/Modules/clinic/posixmodule.c.h
 +++ b/Modules/clinic/posixmodule.c.h
 @@ -10,6 +10,10 @@ preserve
@@ -75,7 +75,7 @@ index 15d1650d004..3591760d332 100644
  "stat($module, /, path, *, dir_fd=None, follow_symlinks=True)\n"
  "--\n"
 diff --git a/Modules/posixmodule.c b/Modules/posixmodule.c
-index 3ea1073a2cd..81954684994 100644
+index 99f8629a11d..21c86e6f900 100644
 --- a/Modules/posixmodule.c
 +++ b/Modules/posixmodule.c
 @@ -221,6 +221,7 @@

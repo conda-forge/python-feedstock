@@ -1,7 +1,7 @@
-From 4573959b5379231d79ce9dd6f065645bef903fe0 Mon Sep 17 00:00:00 2001
+From e1f1535264328491c3bbad104b781dffcf1cbe32 Mon Sep 17 00:00:00 2001
 From: Ray Donnelly <mingw.android@gmail.com>
 Date: Fri, 2 Oct 2020 00:03:12 +0200
-Subject: [PATCH 09/26] cross compile darwin
+Subject: [PATCH 09/25] cross compile darwin
 
 By Isuru Fernando.
 ---
@@ -29,10 +29,10 @@ index b017b841311..f7821ae7f28 100644
      try:
          import plistlib
 diff --git a/configure b/configure
-index 2a4b6fc96cc..772857b4cae 100755
+index 910d679bd36..5e2371a7464 100755
 --- a/configure
 +++ b/configure
-@@ -4114,6 +4114,9 @@ then
+@@ -4131,6 +4131,9 @@ then
  	*-*-linux*)
  		ac_sys_system=Linux
  		;;
@@ -42,7 +42,7 @@ index 2a4b6fc96cc..772857b4cae 100755
  	*-*-cygwin*)
  		ac_sys_system=Cygwin
  		;;
-@@ -4593,6 +4596,9 @@ if test "$cross_compiling" = yes; then
+@@ -4610,6 +4613,9 @@ if test "$cross_compiling" = yes; then
  			_host_ident=$host_cpu
  		esac
  		;;
@@ -53,10 +53,10 @@ index 2a4b6fc96cc..772857b4cae 100755
  		_host_ident=
  		;;
 diff --git a/configure.ac b/configure.ac
-index f51935d8813..2ee3d5cc757 100644
+index 278873fb7d6..8048ca4bcf8 100644
 --- a/configure.ac
 +++ b/configure.ac
-@@ -330,6 +330,9 @@ then
+@@ -341,6 +341,9 @@ then
  	*-*-linux*)
  		ac_sys_system=Linux
  		;;
@@ -66,7 +66,7 @@ index f51935d8813..2ee3d5cc757 100644
  	*-*-cygwin*)
  		ac_sys_system=Cygwin
  		;;
-@@ -777,6 +780,9 @@ if test "$cross_compiling" = yes; then
+@@ -788,6 +791,9 @@ if test "$cross_compiling" = yes; then
  			_host_ident=$host_cpu
  		esac
  		;;

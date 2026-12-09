@@ -1,7 +1,7 @@
-From d78323b00546ff2daed802bc0710a8b6c5459dd9 Mon Sep 17 00:00:00 2001
+From 19f2826930da156e00f93686f6838614fe67cb57 Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Fri, 20 Aug 2021 10:23:51 -0700
-Subject: [PATCH 14/26] Unvendor tcltk
+Subject: [PATCH 14/25] Unvendor tcltk
 
 ---
  PCbuild/_tkinter.vcxproj |  6 ------
@@ -26,7 +26,7 @@ index de9358312ac..3fe2c29c823 100644
      <WriteLinesToFile File="$(OutDir)TCL_LIBRARY.env" Lines="$(tcltkdir)\lib\tcl$(TclMajorVersion).$(TclMinorVersion)" Encoding="utf-8" Overwrite="true" />
    </Target>
 diff --git a/PCbuild/tcltk.props b/PCbuild/tcltk.props
-index 1ab8e96122a..8fbdfbb9a6b 100644
+index 6eed55cc21c..04ae4ba20b6 100644
 --- a/PCbuild/tcltk.props
 +++ b/PCbuild/tcltk.props
 @@ -12,14 +12,13 @@

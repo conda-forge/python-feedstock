@@ -1,14 +1,14 @@
-From 3e40beea16f44e1c37fff0c9582bdc7fda3d473f Mon Sep 17 00:00:00 2001
+From 9334fa8b9e9c6cf3605c075a914dee82af540150 Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Fri, 16 Aug 2024 21:34:43 -0500
-Subject: [PATCH 22/28] Unvendor libmpdec
+Subject: [PATCH 21/27] Unvendor libmpdec
 
 ---
  PCbuild/_decimal.vcxproj | 51 ++++++----------------------------------
  1 file changed, 7 insertions(+), 44 deletions(-)
 
 diff --git a/PCbuild/_decimal.vcxproj b/PCbuild/_decimal.vcxproj
-index 44e1caf..bc4642b 100644
+index 921d22e47b3..0f49d7923f5 100644
 --- a/PCbuild/_decimal.vcxproj
 +++ b/PCbuild/_decimal.vcxproj
 @@ -93,64 +93,27 @@

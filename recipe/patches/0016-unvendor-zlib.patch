@@ -1,7 +1,7 @@
-From 1af2de9e26ec189a48ca483640f3875c892acbdf Mon Sep 17 00:00:00 2001
+From 0502c6fc720ac56ac32f8a119ac8053a75c57e2d Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Wed, 29 Sep 2021 15:21:55 -0700
-Subject: [PATCH 16/28] unvendor zlib
+Subject: [PATCH 16/27] unvendor zlib
 
 ---
  PCbuild/pythoncore.vcxproj         | 14 ++-----
@@ -9,7 +9,7 @@ Subject: [PATCH 16/28] unvendor zlib
  2 files changed, 4 insertions(+), 76 deletions(-)
 
 diff --git a/PCbuild/pythoncore.vcxproj b/PCbuild/pythoncore.vcxproj
-index ece6ab5..a50eaac 100644
+index 0a741375ddb..1c266c8d7e6 100644
 --- a/PCbuild/pythoncore.vcxproj
 +++ b/PCbuild/pythoncore.vcxproj
 @@ -82,7 +82,7 @@
@@ -58,7 +58,7 @@ index ece6ab5..a50eaac 100644
    <ImportGroup Label="ExtensionTargets">
      <Import Project="regen.targets" />
 diff --git a/PCbuild/pythoncore.vcxproj.filters b/PCbuild/pythoncore.vcxproj.filters
-index cdbb257..0851c9a 100644
+index 704da536ce6..a62ae3a8fef 100644
 --- a/PCbuild/pythoncore.vcxproj.filters
 +++ b/PCbuild/pythoncore.vcxproj.filters
 @@ -942,39 +942,6 @@

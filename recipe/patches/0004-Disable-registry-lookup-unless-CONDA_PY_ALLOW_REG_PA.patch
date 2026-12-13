@@ -1,7 +1,7 @@
-From 0d8ff7e4fc3ee5c8f7ffd726596c39edf91e644c Mon Sep 17 00:00:00 2001
+From 8ba1e35a2e7f09bee7d52297a3fc32b16d4e8d8d Mon Sep 17 00:00:00 2001
 From: Ray Donnelly <mingw.android@gmail.com>
 Date: Sat, 27 Oct 2018 18:48:30 +0100
-Subject: [PATCH 04/28] Disable registry lookup unless CONDA_PY_ALLOW_REG_PATHS
+Subject: [PATCH 04/27] Disable registry lookup unless CONDA_PY_ALLOW_REG_PATHS
  is not 0
 
 Co-authored-by: Isuru Fernando<isuruf@gmail.com>
@@ -11,7 +11,7 @@ Co-authored-by: Isuru Fernando<isuruf@gmail.com>
  2 files changed, 3 insertions(+), 1 deletion(-)
 
 diff --git a/Modules/getpath.c b/Modules/getpath.c
-index 22fd425..ea08a53 100644
+index 22fd4253251..ea08a53082f 100644
 --- a/Modules/getpath.c
 +++ b/Modules/getpath.c
 @@ -943,6 +943,7 @@ _PyConfig_InitPathConfig(PyConfig *config, int compute_path_config)
@@ -23,7 +23,7 @@ index 22fd425..ea08a53 100644
          !progname_to_dict(dict, "real_executable") ||
          !library_to_dict(dict, "library") ||
 diff --git a/Modules/getpath.py b/Modules/getpath.py
-index 2ffb1d9..a043970 100644
+index 6afbe4c6898..18f5294757e 100644
 --- a/Modules/getpath.py
 +++ b/Modules/getpath.py
 @@ -52,6 +52,7 @@
@@ -34,7 +34,7 @@ index 2ffb1d9..a043970 100644
  
  # ** Values calculated at runtime **
  # config            -- [in/out] dict of the PyConfig structure
-@@ -719,7 +720,7 @@ elif not pythonpath_was_set:
+@@ -748,7 +749,7 @@ def strip_extended_length_prefix(path):
          stdlib_zip = joinpath(base_prefix, ZIP_LANDMARK)
      pythonpath.append(stdlib_zip)
  

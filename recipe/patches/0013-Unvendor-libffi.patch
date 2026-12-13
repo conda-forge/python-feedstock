@@ -1,14 +1,14 @@
-From b5096324b30574768431a2e715b5fd3cd0bef4f1 Mon Sep 17 00:00:00 2001
+From 597f518a96059d4d2239f18c48dacc9c4c58055f Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Mon, 16 Aug 2021 03:07:40 -0700
-Subject: [PATCH 13/28] Unvendor libffi
+Subject: [PATCH 13/27] Unvendor libffi
 
 ---
  PCbuild/libffi.props | 15 +++------------
  1 file changed, 3 insertions(+), 12 deletions(-)
 
 diff --git a/PCbuild/libffi.props b/PCbuild/libffi.props
-index c14ff06..2c4082a 100644
+index 22c9550e2c0..97fb5966bfb 100644
 --- a/PCbuild/libffi.props
 +++ b/PCbuild/libffi.props
 @@ -2,20 +2,11 @@

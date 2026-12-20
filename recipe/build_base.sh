@@ -261,7 +261,8 @@ _common_configure_args+=(--with-platlibdir=lib)
 _common_configure_args+=(--with-system-libmpdec=yes)
 _common_configure_args+=(--with-readline=editline)
 
-if [[ "${PY_INTERP_DEBUG}" == "yes" || "${target_platform}" != *"-64" || ${PY_FREETHREADING} == yes ]]; then
+if [[ "${PY_INTERP_DEBUG}" == "yes" || ${PY_FREETHREADING} == yes ||
+      ( "${target_platform}" != *"-64" && "${target_platform}" != *"-arm64" ) ]]; then
  _common_configure_args+=(--enable-experimental-jit=no)
 else
  _common_configure_args+=(--enable-experimental-jit=yes-off)

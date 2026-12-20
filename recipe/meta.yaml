@@ -4,7 +4,7 @@
 {% set ver2 = '.'.join(version.split('.')[0:2]) %}
 {% set ver2nd = ''.join(version.split('.')[0:2]) %}
 {% set ver3nd = ''.join(version.split('.')[0:3]) %}
-{% set build_number = 0 %}
+{% set build_number = 1 %}
 
 # this makes the linter happy
 {% set channel_targets = channel_targets or 'conda-forge main' %}
@@ -246,6 +246,10 @@ outputs:
         - echo on  # [win]
         - set  # [win]
         - python -V
+        {% if target_platform == "osx-arm64" and py_interp_debug == "no" and freethreading == "no" %}
+        - env -u PYTHON_JIT python -c "import sys; assert sys._jit.is_available() and not sys._jit.is_enabled()"
+        - PYTHON_JIT=1 python -c "import sys; assert sys._jit.is_enabled()"
+        {% endif %}
         - python3 -V            # [not win]
         - pydoc -h
         - python3-config --help  # [not win]
@@ -477,8 +481,8 @@ about:
 
         conda install python-jit
 
-    or set the environment variable PYTHON_JIT=1. Note that the JIT support
-    is available for x86_64 builds only.
+    or set the environment variable PYTHON_JIT=1. JIT support is available on
+    x86_64 and macOS arm64 for non-debug builds with the GIL.
 
   doc_url: https://www.python.org/doc/versions/
   doc_source_url: https://github.com/python/pythondotorg/blob/master/docs/source/index.rst

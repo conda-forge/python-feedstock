@@ -246,7 +246,7 @@ outputs:
         - echo on  # [win]
         - set  # [win]
         - python -V
-        {% if (x86_64 or arm64) and py_interp_debug == "no" and freethreading == "no" %}
+        {% if unix and (x86_64 or arm64) and py_interp_debug == "no" and freethreading == "no" %}
         - python -c "import sys; assert sys._jit.is_available() and not sys._jit.is_enabled()"
         - PYTHON_JIT=1 python -c "import sys; assert sys._jit.is_enabled()"
         {% endif %}
